@@ -1,6 +1,6 @@
 ![BroFOSS](https://user-images.githubusercontent.com/13851773/35186632-04654536-fe3d-11e7-98d6-9bf5dc273840.png)
 
-Welcome to the **BroFOSS**- An initiative of Open Source Technologies using Computer Science, Electrical and Electronics concepts!
+Welcome to the **BroFOSS** - An Initiative of Open Source Technologies using Computer Science, Electrical and Electronics concepts!
 
 We are going to apply for the first time to Google Summer of Code 2018. Below are some list of ideas for students to apply for, but not limited to it. We are open to new ideas, feel free to discuss them in our [google group](https://groups.google.com/forum/#!forum/brofoss). 
 
