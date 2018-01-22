@@ -23,6 +23,7 @@ We are applying for the first time to Google Summer of Code 2018. Below are some
 **Please use the below idea template to mention ideas:**
 
 ***
+
 **Idea:**
 
 (Mention your idea here.)
@@ -32,7 +33,6 @@ We are applying for the first time to Google Summer of Code 2018. Below are some
 (Mention the technologies and / or software your idea contain.)
 
 ***
-
 
 ## 2. Potential Mentors
 * Anupam Das ([opticod](https://github.com/opticod)) (anupam.das.bwn@gmail.com)
@@ -91,6 +91,8 @@ Arduino/ Raspberry Pi/ BeagleBone, Android Development.
 
 **Please use the below proposal template:**
 
+***
+
 Project Name  - 
 
 Name - 
@@ -104,3 +106,5 @@ Contents -
 4. UI Designs / Wire-frames (if needed, optional)
 5. Timeline
 6. About Yourself
+
+***
