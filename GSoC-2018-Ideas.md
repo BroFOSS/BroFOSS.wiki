@@ -17,8 +17,8 @@ We are applying for the first time to Google Summer of Code 2018. Below are some
    - [E-voting (Cryptography + Web)](#2-e-voting-cryptography--web)
    - [E-voting (Cryptography + Android)](#3-e-voting-cryptography--android)
    - [Moto Navigator (IOT + Android)](#4-moto-navigator-iot--android)
-   - [STM32-Driver (Microcontroller+Embedded-System+STM32)](#5-Low-Level-Driver-for-STM32-Series-Microcontroller-using-Embedded-C)
-   - [STM32-GRBL (Microcontroller+Embedded-System+STM32+CNC)](#6-Porting-the-GRBL-CNC-Library-of-Arduino-to-STM32-Series)
+   - [STM32-Driver (Microcontroller+Embedded-System+STM32)](#5-low-level-driver-for-stm32-series-microcontroller-using-embedded-c)
+   - [STM32-GRBL (Microcontroller+Embedded-System+STM32+CNC)](#6-porting-the-grbl-cnc-library-of-arduino-to-stm32-series)
 4. [Proposal Template](#proposal-template)
 
 ## 1. New Idea Template
