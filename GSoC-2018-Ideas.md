@@ -103,6 +103,8 @@ Microcontroller, Embedded System, STM32
 
 **Idea:**
 
+(Existing open source code repo: https://github.com/BroFOSS/grbl-coreXY-servo)
+
 The Arduino GRBL library works on AVR8 at 16Mhz with a slow motor driving speed and slow processing. Whereas Industrial Standard speed is very high and demands performance. It will be an awesome Open-Source project to port the GRBL to STM32F4 or STM32F7 Microcontroller with an Increased Performance due to Higher Clock and Better Bus Architecture and advance on-chip peripherals. We will also focus on adding all G-Code and M-Code Support.
 
 **Technologies:**
