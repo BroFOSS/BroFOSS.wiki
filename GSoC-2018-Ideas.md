@@ -13,12 +13,13 @@ We are applying for the first time to Google Summer of Code 2018. Below are some
 1. [New Idea Template](#new-idea-template)
 2. [Potential Mentors](#potential-mentors)
 3. [Potential Ideas](#potential-ideas)
-   - [Safe Navigator (IOT + Android)](#1-safe-navigator-iot--android)
-   - [E-voting (Cryptography + Web)](#2-e-voting-cryptography--web)
-   - [E-voting (Cryptography + Android)](#3-e-voting-cryptography--android)
-   - [Moto Navigator (IOT + Android)](#4-moto-navigator-iot--android)
-   - [STM32-Driver (Microcontroller+Embedded-System+STM32)](#5-low-level-driver-for-stm32-series-microcontroller-using-embedded-c)
-   - [STM32-GRBL (Microcontroller+Embedded-System+STM32+CNC)](#6-porting-the-grbl-cnc-library-of-arduino-to-stm32-series)
+   - [STM32-Driver (Microcontroller+Embedded-System+STM32)](#1-low-level-driver-for-stm32-series-microcontroller-using-embedded-c)
+   - [STM32-GRBL (Microcontroller+Embedded-System+STM32+CNC)](#2-porting-the-grbl-cnc-library-of-arduino-to-stm32-series)
+   - [Safe Navigator (IOT + Android)](#3-safe-navigator-iot--android)
+   - [E-voting (Cryptography + Web)](#4-e-voting-cryptography--web)
+   - [E-voting (Cryptography + Android)](#5-e-voting-cryptography--android)
+   - [Moto Navigator (IOT + Android)](#6-moto-navigator-iot--android)
+
 4. [Proposal Template](#proposal-template)
 
 ## 1. New Idea Template
@@ -43,7 +44,30 @@ We are applying for the first time to Google Summer of Code 2018. Below are some
 We are also open to new potential mentors, who wants to join us.
 
 ## 3. Potential Ideas
-### 1. Safe Navigator (IOT + Android)
+
+### 1. Low-Level Driver for STM32 Series Microcontroller using Embedded C
+
+**Idea:**
+
+The HAL library provides by STMicroelectronics for its STM32 Series is bulky and is too complexly designed with a lot of middle layers. So we are looking for creating open-source low-level drivers for all the On-Chip Peripherals of the Microcontroller. We are primarily targeting STM32F4 Series but we are happy with any series starting from STM32L0 Series to STM32F7. Our focus will be developing the lowest layer with Register Access. 
+
+**Technologies:**
+
+Microcontroller, Embedded System, STM32
+
+### 2. Porting the GRBL CNC Library of Arduino to STM32 Series 
+
+**Idea:**
+
+(Existing open source code repo: https://github.com/BroFOSS/grbl-coreXY-servo)
+
+The Arduino GRBL library works on AVR8 at 16Mhz with a slow motor driving speed and slow processing. Whereas Industrial Standard speed is very high and demands performance. It will be an awesome Open-Source project to port the GRBL to STM32F4 or STM32F7 Microcontroller with an Increased Performance due to Higher Clock and Better Bus Architecture and advance on-chip peripherals. We will also focus on adding all G-Code and M-Code Support.
+
+**Technologies:**
+
+Microcontroller, Embedded System, STM32, CNC
+
+### 3. Safe Navigator (IOT + Android)
 
 **Idea:**
 
@@ -55,7 +79,7 @@ Android Development, Google Map API / Mapbox API, Google Cloud Platform / Any ot
 
 Video links to sample accidents to prevent: [Youtube link](https://www.youtube.com/watch?v=CaZWmFWZ_L0)
 
-### 2. E-voting (Cryptography + Web)
+### 4. E-voting (Cryptography + Web)
 
 **Idea:**
 
@@ -65,7 +89,7 @@ In many institutions, we still use the manual based voting system, where a user 
 
 Web Development, Cryptography.
 
-### 3. E-voting (Cryptography + Android)
+### 5. E-voting (Cryptography + Android)
 
 **Idea:**
 
@@ -77,7 +101,7 @@ In many institutions, we still use the manual based voting system, where a user 
 
 Android Development, Cryptography.
 
-### 4. Moto Navigator (IOT + Android)
+### 6. Moto Navigator (IOT + Android)
 
 **Idea:**
 
@@ -89,27 +113,6 @@ Create an Arduino/ Raspberry Pi/ BeagleBone based system, which will automate th
 
 Arduino/ Raspberry Pi/ BeagleBone, Android Development.
 
-### 5. Low-Level Driver for STM32 Series Microcontroller using Embedded C
-
-**Idea:**
-
-The HAL library provides by STMicroelectronics for its STM32 Series is bulky and is too complexly designed with a lot of middle layers. So we are looking for creating open-source low-level drivers for all the On-Chip Peripherals of the Microcontroller. We are primarily targeting STM32F4 Series but we are happy with any series starting from STM32L0 Series to STM32F7. Our focus will be developing the lowest layer with Register Access. 
-
-**Technologies:**
-
-Microcontroller, Embedded System, STM32
-
-### 6. Porting the GRBL CNC Library of Arduino to STM32 Series 
-
-**Idea:**
-
-(Existing open source code repo: https://github.com/BroFOSS/grbl-coreXY-servo)
-
-The Arduino GRBL library works on AVR8 at 16Mhz with a slow motor driving speed and slow processing. Whereas Industrial Standard speed is very high and demands performance. It will be an awesome Open-Source project to port the GRBL to STM32F4 or STM32F7 Microcontroller with an Increased Performance due to Higher Clock and Better Bus Architecture and advance on-chip peripherals. We will also focus on adding all G-Code and M-Code Support.
-
-**Technologies:**
-
-Microcontroller, Embedded System, STM32, CNC
 
 ## 4. Proposal Template
 
