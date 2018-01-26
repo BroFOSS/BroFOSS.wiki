@@ -93,7 +93,7 @@ Web Development, Cryptography.
 
 **Idea:**
 
-**(Android mobile version of Idea 3)**
+**(Android mobile version of Idea 4)**
 
 In many institutions, we still use the manual based voting system, where a user is required to go to a place and write his/ her vote in a paper, and then submit in a box. After few weeks, the results are declared using manual counting. Our idea to create an open source, secure, e-voting system, which can be used by such different institutions to automate their processes. 
 
