@@ -128,6 +128,19 @@ Create an Arduino/ Raspberry Pi/ BeagleBone based system, which will automate th
 
 Arduino/ Raspberry Pi/ BeagleBone, Android Development.
 
+### 7. Secure Smart Shopping System ( IOT )  
+
+**Idea:**
+
+In the era of the IoT we focus on a Secure smart shopping system based on RFID and Cyber Security.
+Smart Shelves Equipeed with RFID Readers monitor all stock Items and Items put into a smart shopping cart can be automatically read and the billing information will be generated on the smart cart.With this Approach we would both reduce Queue time and Human Labours.
+
+**Technologies:**
+Light Weight Cryptography, IoT Gateway and IoT backend, RFID.
+
+
+
+
 
 ## 4. Proposal Template
 
