@@ -10,17 +10,18 @@ Our primary focus is to work on free and open-source software (FOSS), open hardw
 We are applying for the first time to Google Summer of Code 2018. Below are some list of ideas for students to apply for, but not limited to it. We are open to new ideas, feel free to discuss them in our [google group](https://groups.google.com/forum/#!forum/brofoss). 
 
 ## Contents
-1. [New Idea Template](#new-idea-template)
-2. [Potential Mentors](#potential-mentors)
-3. [Potential Ideas](#potential-ideas)
+1. [New Idea Template](#1-new-idea-template)
+2. [Potential Mentors](#2-potential-mentors)
+3. [Potential Ideas](#3-potential-ideas)
    - [STM32-Driver (Microcontroller+Embedded-System+STM32)](#1-low-level-driver-for-stm32-series-microcontroller-using-embedded-c)
    - [STM32-GRBL (Microcontroller+Embedded-System+STM32+CNC)](#2-porting-the-grbl-cnc-library-of-arduino-to-stm32-series)
    - [Safe Navigator (IOT + Android)](#3-safe-navigator-iot--android)
    - [E-voting (Cryptography + Web)](#4-e-voting-cryptography--web)
    - [E-voting (Cryptography + Android)](#5-e-voting-cryptography--android)
    - [Moto Navigator (IOT + Android)](#6-moto-navigator-iot--android)
+   - [Secure Smart Shopping System (IoT)](#7-secure-smart-shopping-system-iot)
 
-4. [Proposal Template](#proposal-template)
+4. [Proposal Template](#4-proposal-template)
 
 ## 1. New Idea Template
 **Please use the below idea template to mention ideas:**
@@ -82,7 +83,7 @@ The Arduino GRBL library works on AVR8 at 16Mhz with a slow motor driving speed 
 
 Microcontroller, Embedded System, STM32, CNC
 
-### 3. Safe Navigator (IOT + Android)
+### 3. Safe Navigator (IoT + Android)
 
 **Idea:**
 
@@ -116,7 +117,7 @@ In many institutions, we still use the manual based voting system, where a user 
 
 Android Development, Cryptography.
 
-### 6. Moto Navigator (IOT + Android)
+### 6. Moto Navigator (IoT + Android)
 
 **Idea:**
 
@@ -128,17 +129,16 @@ Create an Arduino/ Raspberry Pi/ BeagleBone based system, which will automate th
 
 Arduino/ Raspberry Pi/ BeagleBone, Android Development.
 
-### 7. Secure Smart Shopping System ( IOT )  
+### 7. Secure Smart Shopping System (IoT)  
 
 **Idea:**
 
-In the era of the IoT we focus on a Secure smart shopping system based on RFID and Cyber Security.
-Smart Shelves Equipeed with RFID Readers monitor all stock Items and Items put into a smart shopping cart can be automatically read and the billing information will be generated on the smart cart.With this Approach we would both reduce Queue time and Human Labours.
+In the era of the IoT, we focus on a Secure smart shopping system based on RFID and Cyber Security.
+Smart Shelves equipped with RFID Readers monitor all stock items, and items put into a smart shopping cart can be automatically read and the billing information will be generated on the smart cart. With this approach, we would both reduce queue time and human labours.
 
 **Technologies:**
+
 Light Weight Cryptography, IoT Gateway and IoT backend, RFID.
-
-
 
 
 
