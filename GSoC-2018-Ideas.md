@@ -19,7 +19,7 @@ We are applying for the first time to Google Summer of Code 2018. Below are some
    - [E-voting (Cryptography + Web)](#4-e-voting-cryptography--web)
    - [E-voting (Cryptography + Android)](#5-e-voting-cryptography--android)
    - [Moto Navigator (IOT + Android)](#6-moto-navigator-iot--android)
-   - [Secure Smart Shopping System (IoT)](#7-secure-smart-shopping-system-iot)
+   - [Secure Smart Shopping System (IOT)](#7-secure-smart-shopping-system-iot)
 
 4. [Proposal Template](#4-proposal-template)
 
@@ -83,7 +83,7 @@ The Arduino GRBL library works on AVR8 at 16Mhz with a slow motor driving speed 
 
 Microcontroller, Embedded System, STM32, CNC
 
-### 3. Safe Navigator (IoT + Android)
+### 3. Safe Navigator (IOT + Android)
 
 **Idea:**
 
@@ -117,7 +117,7 @@ In many institutions, we still use the manual based voting system, where a user 
 
 Android Development, Cryptography.
 
-### 6. Moto Navigator (IoT + Android)
+### 6. Moto Navigator (IOT + Android)
 
 **Idea:**
 
@@ -129,7 +129,7 @@ Create an Arduino/ Raspberry Pi/ BeagleBone based system, which will automate th
 
 Arduino/ Raspberry Pi/ BeagleBone, Android Development.
 
-### 7. Secure Smart Shopping System (IoT)  
+### 7. Secure Smart Shopping System (IOT)  
 
 **Idea:**
 
